@@ -1,0 +1,28 @@
+Portfolio: 10 tools, 5 builders, 1,000,000 invocations, 400 builds, one month
+
+Vercel Pro, listed prices, USD (database bill excluded)
+  seats                        100.00
+  invocations                    0.60
+  active_cpu                     3.56
+  provisioned_memory             1.77
+  builds                        16.80
+  cdn                            0.00
+  postgres                       0.00
+  usage_subtotal                22.72
+  usage_credit_applied         -20.00
+  total                        102.72
+
+Floo, listed prices, credits then USD (databases included)
+  cpu_serving                    4.01
+  memory                         0.63
+  builds                        16.80
+  postgres_minimums             30.00
+  http_requests                  0.67
+  cdn_egress                     2.67
+  usage_credits                 54.77
+  plan                          25.00
+  extra_credits                 29.77
+  total                         54.77
+
+Vercel total: $102.72/mo   Floo total: $54.77/mo   Difference: $47.95/mo
+Per tool: Vercel $10.27   Floo $5.48
